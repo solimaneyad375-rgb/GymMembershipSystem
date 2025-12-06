@@ -1,0 +1,29 @@
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\bin\Debug\net10.0-windows\GymMembershipSystem.exe
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\bin\Debug\net10.0-windows\GymMembershipSystem.deps.json
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\bin\Debug\net10.0-windows\GymMembershipSystem.runtimeconfig.json
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\bin\Debug\net10.0-windows\GymMembershipSystem.dll
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\bin\Debug\net10.0-windows\GymMembershipSystem.pdb
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.MainMenu.resources
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.MembersForm.resources
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.PaymentsForm.resources
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.csproj.GenerateResource.cache
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.AssemblyInfoInputs.cache
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.AssemblyInfo.cs
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.csproj.CoreCompileInputs.cache
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.dll
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\refint\GymMembershipSystem.dll
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.pdb
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.genruntimeconfig.cache
+C:\Users\CompuMarts\Documents\oop projects\GymMembershipSystem\GymMembershipSystem\obj\Debug\net10.0-windows\ref\GymMembershipSystem.dll
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.MainMenu.resources
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.MembersForm.resources
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.PaymentsForm.resources
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.csproj.GenerateResource.cache
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.AssemblyInfoInputs.cache
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.AssemblyInfo.cs
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.csproj.CoreCompileInputs.cache
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.dll
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\refint\GymMembershipSystem.dll
+C:\Users\CompuMarts\Desktop\file processing project\GymMembershipSystem\obj\Debug\net10.0-windows\GymMembershipSystem.pdb
